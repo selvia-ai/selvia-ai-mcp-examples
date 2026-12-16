@@ -1,6 +1,6 @@
 # Selvia AI MCP examples
 
-Give your AI agent a face. Connect Claude, ChatGPT, Cursor, VS Code or Claude Code to Selvia AI over MCP, then build live, realistic 3D talking avatars just by chatting: pick a face and voice, teach it your website, add tools, and get the embed code.
+Give your AI agent a face. Connect Claude, ChatGPT, Cursor, VS Code or Claude Code to [Selvia AI](https://selviaai.com/) over MCP, then build live, realistic 3D talking avatars just by chatting: pick a face and voice, teach it your website, add tools, and get the embed code.
 
 ## Connect in 30 seconds
 
@@ -14,7 +14,7 @@ The server is `https://talk.selviaai.com/mcp` (Streamable HTTP). Sign in with yo
 | **Cursor** | Copy [configs/.cursor/mcp.json](configs/.cursor/mcp.json) into your project's `.cursor/` folder, or open this link: `cursor://anysphere.cursor-deeplink/mcp/install?name=selvia-ai&config=eyJ1cmwiOiJodHRwczovL3RhbGsuc2VsdmlhYWkuY29tL21jcCJ9` |
 | **VS Code** | Run [configs/vscode.sh](configs/vscode.sh), then MCP: List Servers > selvia-ai > Start > Authenticate. |
 
-Prefer an API key? Send `Authorization: Bearer $SELVIA_API_KEY` instead of signing in (see the commented line in `configs/claude-code.sh`).
+Prefer an API key? Create one under [API keys in the Selvia AI console](https://console.selviaai.com/dashboard/developers) and send `Authorization: Bearer $SELVIA_API_KEY` instead of signing in (see the commented line in `configs/claude-code.sh`).
 
 ## Try these prompts
 
@@ -53,6 +53,7 @@ SELVIA_API_KEY=sk_live_... python public_mcp_demo.py --account   # your account:
 
 ## Next steps
 
+- [Selvia AI MCP setup docs](https://selviaai.com/docs/api/mcp): every app, step by step.
 - [`js-quickstart`](https://github.com/selvia-ai/js-quickstart): put an avatar on a web page.
 - [`python-quickstart`](https://github.com/selvia-ai/python-quickstart): start calls and add tools from Python.
 - [`react-demo`](https://github.com/selvia-ai/react-demo): a reusable `<SelviaAvatar />` component.
